@@ -3,7 +3,8 @@
 - 5가지의 주요 브랜치를 구분하여 프로젝트를 진행함.
 - 5가지 브랜치의 목적에 맞는 상태를 유지하면서 프로젝트를 진행하는 전략.
 
-![](![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/63f2245e-851a-4d72-a5d3-d29d48995336/6c8450e0-0fbf-49c3-bdf3-9e9bbc0915c4/image.png))
+![git](https://github.com/user-attachments/assets/99a8e314-4ed1-48e7-aaac-86b0a4c36b73)
+
 
 **브랜치 종류**
 
