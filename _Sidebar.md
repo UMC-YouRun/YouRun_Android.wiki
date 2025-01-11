@@ -9,6 +9,6 @@
 ## 아키텍처
 - [MVVM 패턴](./mvvm-pattern)
 
-##코드
+## 코드
 - [Kotlin](./kotlin)
 
