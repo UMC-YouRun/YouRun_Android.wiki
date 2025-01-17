@@ -1,5 +1,5 @@
 - 정해진 Template에 맞게 이슈 생성
-- 이슈에 해당하는 Project와 Milestone을 설정
+- 이슈에 해당하는 Milestone을 설정
 - **Bug**:  `bug/이슈명`
 - **Feature**: `feature/이슈명`
 - **Docs**: `docs/이슈명`
